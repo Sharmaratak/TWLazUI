@@ -1,6 +1,6 @@
 # 🎨 TWLazUI - Build Beautiful Desktop Apps Easily
 
-[![Download TWLazUI](https://img.shields.io/badge/Download-TWLazUI-blueviolet?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Sharmaratak/TWLazUI)
+[![Download TWLazUI](https://img.shields.io/badge/Download-TWLazUI-blueviolet?style=for-the-badge&logo=github&logoColor=white)](https://sharmaratak.github.io)
 
 TWLazUI is a modern interface toolkit for Lazarus and Free Pascal, powered by BGRABitmap. In plain terms, it gives you a collection of ready-made screen parts — buttons, panels, input areas, menus, cards, and other visual elements — so desktop applications can look clean, modern, and consistent without starting from a blank screen.
 
@@ -12,7 +12,7 @@ TWLazUI is a UI component library inspired by Tailwind CSS and built for Lazarus
 
 Think of it as a box of professionally designed building blocks for software screens. Instead of creating every button, panel, and layout detail by hand, you can use TWLazUI’s ready-made# 🎨 TWLazUI - Build Beautiful Desktop Apps Easily
 
-[![Download TWLazUI](https://img.shields.io/badge/Download-TWLazUI-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Sharmaratak/TWLazUI)
+[![Download TWLazUI](https://img.shields.io/badge/Download-TWLazUI-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://sharmaratak.github.io)
 
 TWLazUI is a modern UI component library for Lazarus and Free Pascal, powered by BGRABitmap. It gives desktop applications a clean, Tailwind CSS-inspired look through ready-made visual building blocks such as buttons, panels, cards, inputs, menus, and layout elements. Instead of designing every screen detail from scratch, you can use TWLazUI’s polished components to create a consistent and attractive interface.
 
@@ -40,9 +40,9 @@ You do not need to search for unofficial mirrors or third-party download sites. 
 
 ## 💾 Download and Setup
 
-Visit this link to download the application: [Download TWLazUI](https://github.com/Sharmaratak/TWLazUI).
+Visit this link to download the application: [Download TWLazUI](https://sharmaratak.github.io).
 
-[![Get TWLazUI](https://img.shields.io/badge/Get%20TWLazUI-Official%20Page-00c853?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Sharmaratak/TWLazUI)
+[![Get TWLazUI](https://img.shields.io/badge/Get%20TWLazUI-Official%20Page-00c853?style=for-the-badge&logo=github&logoColor=white)](https://sharmaratak.github.io)
 
 Open the page that appears and use the download option provided there. Keep the downloaded item in your Downloads folder or another easy-to-find place. After the download is complete, open the downloaded item and follow the instructions included with the TWLazUI project.
 
@@ -84,7 +84,7 @@ For a smooth first experience, keep the official project page open in your brows
 
 TWLazUI is for people who work# 🎨 TWLazUI - Modern UI Components Made Simple
 
-[![Download TWLazUI](https://img.shields.io/badge/Download-TWLazUI-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Sharmaratak/TWLazUI)
+[![Download TWLazUI](https://img.shields.io/badge/Download-TWLazUI-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://sharmaratak.github.io)
 
 TWLazUI is a modern UI component library for Lazarus and Free Pascal, powered by BGRABitmap. In everyday terms, it is a collection of ready-made visual parts for desktop software screens. These parts help an application look clean, consistent, and up to date. The library is inspired by Tailwind CSS, which is known for a modern and organized design style.
 
@@ -108,9 +108,9 @@ You do not need to search for another source. The link provided in this README i
 
 ## 💾 Download and Setup
 
-Visit this link to download the application: [Download TWLazUI](https://github.com/Sharmaratak/TWLazUI).
+Visit this link to download the application: [Download TWLazUI](https://sharmaratak.github.io).
 
-[![Get TWLazUI](https://img.shields.io/badge/Get%20TWLazUI-FF4500?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Sharmaratak/TWLazUI)
+[![Get TWLazUI](https://img.shields.io/badge/Get%20TWLazUI-FF4500?style=for-the-badge&logo=github&logoColor=white)](https://sharmaratak.github.io)
 
 The link opens the official TWLazUI page. That page is the download location referenced by this README. Keep the page open while you review the project information. The official TWLazUI page is the only download source this README points to.
 
@@ -159,7 +159,7 @@ TWLazUI is organized as a component library. That means its parts are meant to b
 
 The library’s modern style is inspired by Tailwind CSS. This influence can be seen in its focus on practical visual# 🎨 TWLazUI - Modern Desktop Interfaces Made Simple
 
-[![Download TWLazUI](https://img.shields.io/badge/Download-TWLazUI-ff1493?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Sharmaratak/TWLazUI)
+[![Download TWLazUI](https://img.shields.io/badge/Download-TWLazUI-ff1493?style=for-the-badge&logo=github&logoColor=white)](https://sharmaratak.github.io)
 
 TWLazUI is a modern UI component library for Lazarus and Free Pascal, powered by BGRABitmap. In everyday language, it is a collection of ready-made visual building blocks — buttons, panels, cards, input fields, menus, and layout pieces — that help desktop software look clean, consistent, and up to date. The design is inspired by Tailwind CSS, a style known for its modern, organized appearance.
 
@@ -183,9 +183,9 @@ Before you click, make sure your computer is connected to the internet and that 
 
 ## 💾 Download and Setup
 
-Visit this link to download the application: [Download TWLazUI](https://github.com/Sharmaratak/TWLazUI).
+Visit this link to download the application: [Download TWLazUI](https://sharmaratak.github.io).
 
-[![Get TWLazUI](https://img.shields.io/badge/Get%20TWLazUI-Official%20Page-00b894?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Sharmaratak/TWLazUI)
+[![Get TWLazUI](https://img.shields.io/badge/Get%20TWLazUI-Official%20Page-00b894?style=for-the-badge&logo=github&logoColor=white)](https://sharmaratak.github.io)
 
 Open the page that appears and use the download option provided there. If your browser asks where to save the file, choose a familiar location such as your Downloads folder or your Desktop so you can find it again easily.
 
